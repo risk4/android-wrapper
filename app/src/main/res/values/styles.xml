@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.CbtSecure" parent="Theme.MaterialComponents.Light.NoActionBar">
-        <item name="colorPrimary">#3B5BFF</item>
-        <item name="colorPrimaryDark">#2440D4</item>
-        <item name="colorAccent">#3B5BFF</item>
+    <style name="Theme.CbtSecure" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#3B5BFF</item>
         <item name="android:windowActionModeOverlay">true</item>
     </style>
 </resources>
